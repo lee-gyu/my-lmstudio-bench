@@ -1,0 +1,23 @@
+{
+  "name": "my-lmstudio-bench",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0",
+  "type": "module",
+  "devDependencies": {
+    "@lmstudio/sdk": "^2.1.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2"
+  }
+}
