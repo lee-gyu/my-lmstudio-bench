@@ -1,8 +1,16 @@
 {
   "name": "my-lmstudio-bench",
   "private": true,
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --env-file .env src/bench.ts"
+  },
+  "devDependencies": {
+    "@lmstudio/sdk": "^2.1.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2"
   },
   "devEngines": {
     "packageManager": {
@@ -11,13 +19,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.26.0",
-  "type": "module",
-  "devDependencies": {
-    "@lmstudio/sdk": "^2.1.0",
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "typescript": "^7.0.2"
-  }
+  "packageManager": "pnpm@12.26.0"
 }
